@@ -29,7 +29,7 @@ fruits.forEach(element => {   //showing as list by using element.
 
 // map() task
 
-let numbers = [10, 20, 30, 40, 50]; 
+/* let numbers = [10, 20, 30, 40, 50]; 
 console.log("Origianl Array: ", numbers);
 
 let addTen = numbers.map(function (num) {
@@ -44,8 +44,37 @@ let greaterThanThirty = numbers.filter(function (num) {
     return num > 30;
 });
 
-console.log("Greater than 30: ", greaterThanThirty);
+console.log("Greater than 30: ", greaterThanThirty); */
 
 
+// Task 3 — reduce(), find(), findIndex()
+
+let marks = [40, 55, 70, 85, 30];
+console.log("Origianl Array: ", marks);
+
+//reduce() দিয়ে মোট marks বের করতে হবে
+
+let totalMarks = marks.reduce(function (total, mark) {
+    return total + mark;
+}, 0);
+
+console.log("Total Marks:" , totalMarks);
+
+//find() দিয়ে প্রথম 70 বা তার বেশি mark খুঁজে বের করতে হবে
+
+let firstBigMarks = marks.find(function (mark) {
+    return mark >= 70;
+});
+
+console.log( "70 or more: ", firstBigMarks);
+
+
+//findIndex() দিয়ে 85 এর index বের করতে হবে
+
+let indexOf85 = marks.findIndex(function (mark) {
+    return mark === 85;
+});
+
+console.log("Index of 85: ", indexOf85);
 
 
