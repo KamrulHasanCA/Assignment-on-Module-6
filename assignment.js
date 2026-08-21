@@ -49,7 +49,7 @@ console.log("Greater than 30: ", greaterThanThirty); */
 
 // Task 3 — reduce(), find(), findIndex()
 
-let marks = [40, 55, 70, 85, 30];
+/* let marks = [40, 55, 70, 85, 30];
 console.log("Origianl Array: ", marks);
 
 //reduce() দিয়ে মোট marks বের করতে হবে
@@ -75,6 +75,28 @@ let indexOf85 = marks.findIndex(function (mark) {
     return mark === 85;
 });
 
-console.log("Index of 85: ", indexOf85);
+console.log("Index of 85: ", indexOf85); */
 
 
+// Task 4 — Object Methods
+
+let students = {
+    name: "Rahim",
+    age: 22,
+    city: "Chittagong"
+};
+
+ // Object.keys() দিয়ে keys দেখাও।
+console.log("Object Keys: ",  Object.keys(students));
+
+// Object.values() দিয়ে values দেখাও।
+console.log("Object Values: ", Object.values(students));
+
+// Object.entries() দিয়ে key ও value দেখাও।
+Object.entries(students).forEach(function (entry) {
+    console.log("Key : value - " + entry[0] + " : " + entry[1]);
+});
+
+
+// hasOwnProperty() দিয়ে name property আছে কিনা check করতে হবে
+console.log("Has name? ", students.hasOwnProperty("name"));
