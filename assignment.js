@@ -105,7 +105,7 @@ console.log("Has name? ", students.hasOwnProperty("name"));
 
 //Task 5 — Set
 
-let numberSet = new Set([10, 20, 30]);
+/* let numberSet = new Set([10, 20, 30]);
 
 // add() দিয়ে 40 যোগ করতে হবে
 
@@ -123,4 +123,25 @@ console.log("if has 30? ", numberSet.has(30));
 console.log("all values using forEach: "); 
 numberSet.forEach(function (value) {
     console.log(" value: ", value);
-});
+}); */
+
+// Task 6 — Map
+
+let student = new Map();
+
+// set() দিয়ে name → Rahim
+student.set("name" , "Rahim"); 
+
+// set() দিয়ে age → 22
+student.set("age" , 22);
+
+// get() দিয়ে name বের করতে হবে
+console.log("Name: ", student.get("name"));
+
+// has() দিয়ে age আছে কিনা check করতে হবে
+console.log("Has age? ", student.has("age"));
+
+// size দিয়ে কয়টি data আছে দেখাও।
+console.log("Total Data Size: ", student.size);
+
+
