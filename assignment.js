@@ -150,19 +150,19 @@ console.log("Total Data Size: ", student.size); */
 
 // spread:
 
-let a = [1, 2, 3];
+/* let a = [1, 2, 3];
 let b = [4, 5, 6];
 
 // Spread operator ব্যবহার করে দুইটি Array একসাথে করতে হবে
 let combined = [...a, ...b];
 console.log("Array a and b: ", a, b);
-console.log("Combined (spread): ", combined);
+console.log("Combined (spread): ", combined); */
 
 // Rest
 
 // একটি function তৈরি করো যেখানে যতগুলো number দেওয়া হবে সবগুলো যোগ করতে হবে
 
-function sum(...numbers){
+/* function sum(...numbers){
     let total = 0;
     for (let num of numbers) {
         total += num;
@@ -171,6 +171,38 @@ function sum(...numbers){
 }
 
 console.log("sum(10, 20, 30)= ", sum(10, 20, 30));
-console.log("sum(5, 15, 25, 35, 45) =", sum(5, 15, 25, 35, 45));
+console.log("sum(5, 15, 25, 35, 45) =", sum(5, 15, 25, 35, 45)); */
+
+
+// Task 8 — Class & Constructor
+
+
+// Student নামে একটি Class তৈরি করতে হবে
+class Student {
+    constructor(name, age, course) {
+        this.name = name;
+        this.age = age;
+        this.course = course;
+    }
+    showInfo() {
+        console.log(
+            "Name: " + this.name +
+            ", Age: " + this.age +
+            ", Course: " + this.course
+
+        );
+    }
+}
+
+// তারপর দুইজন student-এর object তৈরি করতে হবে
+
+let student1 = new Student("Aizaad", 22, "Javascript");
+let student2 = new Student("Noman", 25, "React");
+
+
+student1.showInfo();
+student2.showInfo();
+
+
 
 
