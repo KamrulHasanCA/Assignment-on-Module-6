@@ -80,7 +80,7 @@ console.log("Index of 85: ", indexOf85); */
 
 // Task 4 — Object Methods
 
-let students = {
+/* let students = {
     name: "Rahim",
     age: 22,
     city: "Chittagong"
@@ -100,3 +100,27 @@ Object.entries(students).forEach(function (entry) {
 
 // hasOwnProperty() দিয়ে name property আছে কিনা check করতে হবে
 console.log("Has name? ", students.hasOwnProperty("name"));
+ */
+
+
+//Task 5 — Set
+
+let numbers = new Set([10, 20, 30]);
+
+// add() দিয়ে 40 যোগ করতে হবে
+
+numbers.add(40); 
+    console.log("After add  40: ", numbers);
+
+// delete() দিয়ে 20 remove করতে হবে
+numbers.delete(20);
+console.log("after remove 20: ", numbers);
+
+// has() দিয়ে 30 আছে কিনা check করতে হবে
+console.log("if has 30? ", numbers.has(30));
+
+// forEach() দিয়ে সব value print করতে হবে
+console.log("all values using forEach: "); 
+numbers.forEach(function (value) {
+    console.log(" value: ", value);
+});
