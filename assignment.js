@@ -127,7 +127,7 @@ numberSet.forEach(function (value) {
 
 // Task 6 — Map
 
-let student = new Map();
+/* let student = new Map();
 
 // set() দিয়ে name → Rahim
 student.set("name" , "Rahim"); 
@@ -142,6 +142,35 @@ console.log("Name: ", student.get("name"));
 console.log("Has age? ", student.has("age"));
 
 // size দিয়ে কয়টি data আছে দেখাও।
-console.log("Total Data Size: ", student.size);
+console.log("Total Data Size: ", student.size); */
+
+
+
+// Task 7 — Spread & Rest
+
+// spread:
+
+let a = [1, 2, 3];
+let b = [4, 5, 6];
+
+// Spread operator ব্যবহার করে দুইটি Array একসাথে করতে হবে
+let combined = [...a, ...b];
+console.log("Array a and b: ", a, b);
+console.log("Combined (spread): ", combined);
+
+// Rest
+
+// একটি function তৈরি করো যেখানে যতগুলো number দেওয়া হবে সবগুলো যোগ করতে হবে
+
+function sum(...numbers){
+    let total = 0;
+    for (let num of numbers) {
+        total += num;
+    }
+    return total;
+}
+
+console.log("sum(10, 20, 30)= ", sum(10, 20, 30));
+console.log("sum(5, 15, 25, 35, 45) =", sum(5, 15, 25, 35, 45));
 
 
