@@ -178,7 +178,7 @@ console.log("sum(5, 15, 25, 35, 45) =", sum(5, 15, 25, 35, 45)); */
 
 
 // Student নামে একটি Class তৈরি করতে হবে
-class Student {
+/* class Student {
     constructor(name, age, course) {
         this.name = name;
         this.age = age;
@@ -201,8 +201,46 @@ let student2 = new Student("Noman", 25, "React");
 
 
 student1.showInfo();
-student2.showInfo();
+student2.showInfo(); */
 
+
+// Task 9 — Inheritance & Overriding
+
+  // Parent class
+  class Person {
+    constructor(name, age) {
+      this.name = name;
+      this.age = age;
+    }
+ 
+    introduce() {
+      console.log("Hi, I am " + this.name + " and I am " + this.age + " years old.");
+    }
+  }
+ 
+  // Child class — Person কে extends করা হলো
+  class Student extends Person {
+    constructor(name, age, course) {
+      super(name, age); // parent class এর constructor call
+      this.course = course;
+    }
+ 
+    // Method Overriding — একই নামের method, আলাদা output
+    introduce() {
+      console.log(
+        "Hi, I am " + this.name + ", a student of " + this.course +
+        ". I am " + this.age + " years old."
+      );
+    }
+  }
+ 
+  let person1 = new Person("Rahim", 40);
+  let student1 = new Student("Karim", 23, "JavaScript");
+ 
+  person1.introduce();   // Parent class এর method
+  student1.introduce();  // Overridden method
+ 
+ 
 
 
 
